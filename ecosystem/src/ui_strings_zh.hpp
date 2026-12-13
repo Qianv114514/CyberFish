@@ -1,0 +1,193 @@
+#pragma once
+#include "cyberfish/ecosystem_observations.hpp"
+#include <string_view>
+
+namespace cyberfish::eco::ui_zh {
+inline constexpr wchar_t appTitle[]=L"CyberFish 数字水族箱";
+inline constexpr char appTitleUtf8[]="CyberFish 数字水族箱";
+inline constexpr wchar_t windowTitle[]=L"CyberFish 数字水族箱";
+inline constexpr wchar_t visualHudFormat[]=L"画面：%ls  ·  质量：%ls";
+inline constexpr wchar_t saveFailure[]=L"生态存档未能保存，请检查保存目录的可用空间和写入权限。";
+inline constexpr wchar_t axisOne[]=L"1";
+inline constexpr wchar_t axisZero[]=L"0";
+inline constexpr wchar_t clickFeed[]=L"单击水面即可投喂";
+inline constexpr wchar_t immersiveTitle[]=L"CyberFish 水族箱";
+inline constexpr wchar_t fullscreenHelp[]=L"F11  全屏观赏";
+inline constexpr wchar_t switchHabitatDesktop[]=L"Tab  切换栖息地";
+inline constexpr wchar_t marineMouseHelp[]=L"单击水面制造涟漪  ·  右键拖动搅动水流";
+inline constexpr wchar_t freshwaterMouseHelp[]=L"单击投喂  ·  双击制造涟漪  ·  右键拖动搅动水流";
+inline constexpr wchar_t moonJelliesTitle[]=L"月亮水母";
+inline constexpr wchar_t aquariumTitle[]=L"水族箱";
+inline constexpr wchar_t threeJellies[]=L"3 只水母";
+inline constexpr wchar_t fishCountFormat[]=L"%u 条鱼";
+inline constexpr wchar_t marineHabitatLabel[]=L"海水栖息地";
+inline constexpr wchar_t foodCountFormat[]=L"水中饲料颗粒：%u";
+inline constexpr wchar_t disturbWater[]=L"搅动水流";
+inline constexpr wchar_t feedAquarium[]=L"投喂鱼缸";
+inline constexpr wchar_t resume[]=L"继续";
+inline constexpr wchar_t pause[]=L"暂停";
+inline constexpr wchar_t simulationLayers[]=L"模拟图层";
+inline constexpr wchar_t flowVectors[]=L"水流向量";
+inline constexpr wchar_t on[]=L"开启";
+inline constexpr wchar_t off[]=L"关闭";
+inline constexpr wchar_t picFlip[]=L"PIC / FLIP 流体";
+inline constexpr wchar_t resetAquarium[]=L"重置水族箱";
+inline constexpr wchar_t stageDawn[]=L"黎明";
+inline constexpr wchar_t stageDay[]=L"白昼";
+inline constexpr wchar_t stageDusk[]=L"黄昏";
+inline constexpr wchar_t stageNight[]=L"夜间";
+inline constexpr wchar_t qualityLow[]=L"低";
+inline constexpr wchar_t qualityMedium[]=L"中";
+inline constexpr wchar_t qualityDisplayHigh[]=L"高";
+inline constexpr wchar_t stageQualityFormat[]=L"%ls · 画质%ls   Q / 0–4";
+inline constexpr wchar_t frameTime[]=L"帧时间";
+inline constexpr wchar_t workingSetFormat[]=L"工作集 %u MiB";
+inline constexpr wchar_t missingAssets[]=L"水族箱 PNG 素材缺失或无法读取：\n%ls";
+inline constexpr wchar_t presetNatural[]=L"自然标准";
+inline constexpr wchar_t presetCinematic[]=L"写实电影感";
+inline constexpr wchar_t presetArtistic[]=L"艺术氛围";
+inline constexpr wchar_t presetScientific[]=L"专业观察";
+inline constexpr wchar_t qualityBalanced[]=L"均衡";
+inline constexpr wchar_t qualityHigh[]=L"高画质";
+inline constexpr wchar_t qualityPerformance[]=L"性能优先";
+inline constexpr wchar_t aquarium[]=L"沉浸观赏";
+inline constexpr wchar_t workbench[]=L"生态工作台";
+inline constexpr wchar_t controls[]=L"环境控制";
+inline constexpr wchar_t events[]=L"生态事件";
+inline constexpr wchar_t trends[]=L"趋势观察";
+inline constexpr wchar_t freshwater[]=L"淡水水族箱";
+inline constexpr wchar_t marine[]=L"海水水族箱";
+inline constexpr wchar_t sharedWorld[]=L"与观赏模式共用同一生态状态";
+inline constexpr wchar_t openControls[]=L"F2  环境控制";
+inline constexpr wchar_t openEvents[]=L"F3  生态事件";
+inline constexpr wchar_t openTrends[]=L"F5  趋势观察";
+inline constexpr wchar_t switchMode[]=L"F1  切换观赏 / 工作台";
+inline constexpr wchar_t switchHabitat[]=L"Tab  切换淡水 / 海水栖息地";
+inline constexpr wchar_t aquariumHelp[]=L"F1 工作台  ·  F / 点击投喂  ·  空格暂停  ·  Tab切换栖息地";
+inline constexpr wchar_t plantPreview[]=L"水草原型：独立预览，未进入正式场景";
+inline constexpr wchar_t workbenchActivityFormat[]=L"%ls  %.1f秒  ·  %.1fx";
+inline constexpr wchar_t workbenchPopulationFormat[]=L"个体 %u  ·  平均能量 %.2f";
+inline constexpr wchar_t workbenchWaterFormat[]=L"氧模拟值 %.2f  ·  清澈度 %.2f";
+inline constexpr wchar_t feedStockFormat[]=L"%ls %.0f%%  /  库存 %.2f (0–1)";
+inline constexpr wchar_t lightSettingFormat[]=L"当前 %.2f / 目标 %.2f / %ls";
+inline constexpr wchar_t flowSettingFormat[]=L"当前 %.2f / [%+.2f, %+.2f]";
+inline constexpr wchar_t runSettingFormat[]=L"%ls %.1fx / 待处理换水 %.2f";
+inline constexpr wchar_t statusWaterFormat[]=L"氧模拟值 %.2f  /  清澈度 %.2f";
+inline constexpr wchar_t statusActivityFormat[]=L"平均能量 %.2f  /  觅食 %u/%u";
+inline constexpr wchar_t trendWaterLegend[]=L"氧模拟值 / 清澈度";
+inline constexpr wchar_t trendResourcesLegend[]=L"颗粒饲料 / 浮游生物 / 生物膜";
+inline constexpr wchar_t trendGroupLegend[]=L"平均能量 / 活动 / 最低能量";
+inline constexpr wchar_t trendWaterMarkHelp[]=L"标记：投=投喂 / 换=换水 / 氧=氧模拟预警";
+inline constexpr wchar_t titleWorkbenchFormat[]=L"%ls | %ls | 第%llu步 | %ls %.2f | 水流 %.2f | %ls %.2f";
+inline constexpr wchar_t titleAquariumFormat[]=L"%ls | %ls | %.1f秒 | %ls %.1fx | 投喂 %.0f%%";
+inline constexpr wchar_t consoleHelp[]=L"F1观赏/工作台  F2控制  F3事件  F5趋势  V视觉预设  Q画质  H显示/隐藏HUD  Tab栖息地  F11全屏  F/单击投喂  空格暂停";
+inline constexpr wchar_t feedFeedbackFormat[]=L"库存 %.2f → %.2f%ls";
+inline constexpr wchar_t waterFeedbackFormat[]=L"换水 %.2f → %.2f%ls";
+inline constexpr wchar_t resetEnvironment[]=L"已恢复自动光照和水流";
+inline constexpr wchar_t nutrientsReadoutFormat[]=L"营养库存 %.2f / 有机碎屑 %.2f";
+inline constexpr wchar_t eventCountFormat[]=L"%zu %ls";
+inline constexpr wchar_t eventTimeFormat[]=L"%ls / %.2f秒";
+inline constexpr wchar_t flowEventFormat[]=L"[%+.2f,%+.2f] → [%+.2f,%+.2f]";
+inline constexpr wchar_t lightEventFormat[]=L"%.2f → %.2f / %ls";
+inline constexpr wchar_t valueChangeFormat[]=L"%.2f → %.2f%ls";
+inline constexpr wchar_t ledgerValueFormat[]=L"%ls：%.4f";
+inline constexpr wchar_t uncertainCauseFormat[]=L"%.2f → %.2f / %ls";
+inline constexpr wchar_t observedValueFormat[]=L"%ls %.2f → %.2f";
+inline constexpr wchar_t unavailableMeasurement[]=L"模拟指标，不是传感器实测值";
+inline constexpr wchar_t feeding[]=L"投喂与库存";
+inline constexpr wchar_t feedNow[]=L"立即投喂";
+inline constexpr wchar_t pellets[]=L"颗粒饲料";
+inline constexpr wchar_t plankton[]=L"浮游生物";
+inline constexpr wchar_t toggleFood[]=L"切换饲料类型";
+inline constexpr wchar_t doseSmall[]=L"8%";
+inline constexpr wchar_t doseMedium[]=L"24%";
+inline constexpr wchar_t doseLarge[]=L"60% 投喂";
+inline constexpr wchar_t lightPhase[]=L"光照与昼夜阶段";
+inline constexpr wchar_t autoPhase[]=L"自动";
+inline constexpr wchar_t dawn[]=L"黎明";
+inline constexpr wchar_t day[]=L"白昼";
+inline constexpr wchar_t dusk[]=L"黄昏";
+inline constexpr wchar_t night[]=L"夜间";
+inline constexpr wchar_t dim[]=L"调暗";
+inline constexpr wchar_t brighten[]=L"调亮";
+inline constexpr wchar_t currentWater[]=L"水流与换水";
+inline constexpr wchar_t flowLeft[]=L"向左";
+inline constexpr wchar_t flowRight[]=L"向右";
+inline constexpr wchar_t flowUp[]=L"向上";
+inline constexpr wchar_t flowDown[]=L"向下";
+inline constexpr wchar_t flowStop[]=L"停止水流";
+inline constexpr wchar_t waterChange[]=L"换水 35%";
+inline constexpr wchar_t resetEnv[]=L"恢复自动光照 / 水流";
+inline constexpr wchar_t slower[]=L"减慢模拟";
+inline constexpr wchar_t faster[]=L"加快模拟";
+inline constexpr wchar_t pauseResume[]=L"暂停 / 继续";
+inline constexpr wchar_t switchHabitatButton[]=L"切换淡水 / 海水";
+inline constexpr wchar_t running[]=L"运行中";
+inline constexpr wchar_t paused[]=L"已暂停";
+inline constexpr wchar_t actual[]=L"当前";
+inline constexpr wchar_t target[]=L"目标";
+inline constexpr wchar_t stock[]=L"库存";
+inline constexpr wchar_t limited[]=L"（已按容量限制）";
+inline constexpr wchar_t waterQueued[]=L"待处理换水";
+inline constexpr wchar_t oxygen[]=L"溶解氧模拟值";
+inline constexpr wchar_t clarity[]=L"水体清澈度指标";
+inline constexpr wchar_t meanEnergy[]=L"群体平均能量";
+inline constexpr wchar_t foraging[]=L"觅食个体";
+inline constexpr wchar_t normalized[]=L"归一化模拟指标 0–1";
+inline constexpr wchar_t warningDose[]=L"大剂量可能降低清澈度和氧模拟值。";
+inline constexpr wchar_t waitingEvents[]=L"等待用户操作或生态模型事件。";
+inline constexpr wchar_t retainedNewest[]=L"保留记录 · 从新到旧";
+inline constexpr wchar_t lastSamples[]=L"最近90个样本 · 模拟时间约每秒记录一次";
+inline constexpr wchar_t water[]=L"水体指标";
+inline constexpr wchar_t resource[]=L"资源库存";
+inline constexpr wchar_t group[]=L"群体状态";
+inline constexpr wchar_t collecting[]=L"正在收集趋势样本";
+inline constexpr wchar_t simTime[]=L"模拟时间";
+inline constexpr wchar_t population[]=L"当前个体数";
+inline constexpr wchar_t openHint[]=L"按 Enter 或单击打开面板；F1 返回沉浸观赏。";
+inline constexpr wchar_t eventPageHelp[]=L"Page Up / Down 翻页 · F2 控制 · F5 趋势";
+inline constexpr wchar_t trendsHelp[]=L"F2 控制 · F3 事件 · F5 返回观赏";
+inline constexpr wchar_t controlHelp[]=L"F4 / Enter 选择 · Tab 切换栖息地";
+inline constexpr wchar_t phaseLocked[]=L"固定阶段";
+inline constexpr wchar_t autoLighting[]=L"自动光照";
+inline constexpr wchar_t timeStopped[]=L"模拟已暂停";
+inline constexpr wchar_t timeAdvancing[]=L"模拟继续运行";
+inline constexpr wchar_t resourceLedger[]=L"资源账本记录";
+inline constexpr wchar_t causeUncertain[]=L"变化原因尚未确认";
+inline constexpr wchar_t observed[]=L"观测变化";
+inline constexpr wchar_t markFeed[]=L"投";
+inline constexpr wchar_t markWater[]=L"换";
+inline constexpr wchar_t markOxygen[]=L"氧";
+
+inline const wchar_t* eventSource(EventSource source) noexcept {
+    switch(source){case EventSource::User:return L"用户操作";case EventSource::Model:return L"生态模型";case EventSource::Storage:return L"存档系统";} return L"未知来源";
+}
+inline const wchar_t* controlError(ControlError error) noexcept {
+    switch(error){
+        case ControlError::None:return L"操作已生效"; case ControlError::Number:return L"数值必须是有限数";
+        case ControlError::Food:return L"请先选择饲料类型"; case ControlError::Position:return L"投喂位置必须在水箱内";
+        case ControlError::Dose:return L"投喂量超出允许范围"; case ControlError::Light:return L"光照和阶段须在0到1之间或设为自动";
+        case ControlError::Flow:return L"水流方向设置无效"; case ControlError::WaterChange:return L"换水比例须在1%到85%之间";
+        case ControlError::Pause:return L"运行状态设置无效"; case ControlError::Speed:return L"模拟速度须在0.5到4倍之间";
+        case ControlError::Kind:return L"未知控制项"; case ControlError::Sequence:return L"控制序号已达到上限";
+    } return L"未知控制错误";
+}
+inline const wchar_t* eventTitle(const EcologyEvent& e) noexcept {
+    if(e.kind==EventKind::Command) switch(static_cast<CommandKind>(e.detail)){
+        case CommandKind::Feed:return e.values[1]<=e.values[0]?L"饲料请求达到库存上限":(e.flags&2?L"已添加浮游生物":L"已添加颗粒饲料");
+        case CommandKind::Light:return L"已调整光照";case CommandKind::Flow:return L"已调整水流方向";
+        case CommandKind::WaterChange:return L"已安排换水";case CommandKind::Pause:return e.values[1]>0?L"模拟已暂停":L"模拟已继续";
+        case CommandKind::Speed:return L"已调整模拟速度";case CommandKind::FeedPreference:return L"已调整投喂偏好";
+    }
+    switch(e.kind){
+        case EventKind::Rejected:return L"控制请求未通过校验";case EventKind::Switched:return L"已切换栖息地";
+        case EventKind::Saved:return L"生态状态已保存";case EventKind::Restored:return e.detail?L"已恢复备份":L"生态状态已恢复";
+        case EventKind::SaveFailed:return L"保存失败";case EventKind::OxygenLow:return L"溶解氧模拟值偏低";
+        case EventKind::OxygenRecovered:return L"氧模拟值已恢复";case EventKind::FoodLow:return L"悬浮饲料库存偏低";
+        case EventKind::FoodRecovered:return L"饲料库存已恢复";case EventKind::EnergyLow:return L"群体能量偏低";
+        case EventKind::EnergyRecovered:return L"群体能量已恢复";case EventKind::ForagingChanged:return L"觅食个体数发生变化";
+        case EventKind::Consumption:return L"资源已被摄食和代谢";case EventKind::WaterExchanged:return L"换水流程已移除有机碎屑";
+        default:return L"生态事件";
+    }
+}
+} // namespace cyberfish::eco::ui_zh
